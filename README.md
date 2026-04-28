@@ -1,7 +1,7 @@
 # Login Application - GUI User Registration
 
 ##  Overview
-This is a simple Java Swing-based graphical user interface (GUI) application that allows users to enter their **Username**, **Email**, and **Password** for registration purposes. When the user clicks the SUBMIT button, the application displays the entered data in a dialog box.
+This is a  Java S graphical user interface  application that allows users to enter their **Username**, **Email**, and **Password** for registration purposes. When the user clicks the SUBMIT button, the application displays the entered data.
 
 ##  Features
 - User-friendly graphical interface
